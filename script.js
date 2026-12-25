@@ -4,6 +4,9 @@
  * quick-view modals, wishlist filtering, and demo checkout.
  */
 
+
+// this is an javascript file that contains the logic for the e-commerce storefront
+// this is an js file that contains the logic for the e-commerce storefront
 const STORAGE_KEYS = {
   CART: "kanso_cart_v1",
   WISHLIST: "kanso_wishlist_v1",
